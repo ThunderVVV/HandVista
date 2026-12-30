@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+/.env
+/.DS_Store
+/outputs/
+/datasets/
+/weights/
+/_DATA/
+*.ckpt
+*.pt
+*.pkl
